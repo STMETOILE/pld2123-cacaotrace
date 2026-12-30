@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>CacaoTrace — DApp Complète</title>
+  <script src="https://cdn.jsdelivr.net/npm/web3@4.16.0/dist/web3.min.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; line-height: 1.5; }
+    fieldset { margin-bottom: 1rem; border-radius: 6px; border: 1px solid #ccc; }
+    input, select, button { margin: .3rem; padding: .4rem; }
+    #zoneRegulateur { display: none; background: #f9f5ff; border-color: #7e22ce; }
+    #journal { background: #f4f4f4; padding: 1rem; min-height: 6rem; white-space: pre-wrap; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1>CacaoTrace — Traçabilité des lots</h1>
+  <button id="connecter">Connecter MetaMask</button>
+  <p>Compte : <span id="compte">non connecté</span> (<span id="role">-</span>)</p>
+
+  <fieldset id="zoneRegulateur">
+    <legend>Administration (Régulateur uniquement)</legend>
+    <input id="acteurAddr" placeholder="Adresse 0x... de l'acteur" size="44" />
+    <select id="acteurStatut">
+      <option value="true">Agréer (true)</option>
+      <option value="false">Révoquer (false)</option>
+    </select>
+    <button id="btnAgreer">Valider</button>
+  </fieldset>
+
+  <fieldset>
+    <legend>1. Créer un lot (Coopérative)</legend>
+    <input id="origine" placeholder="Origine (ex. Soubré)" />
+    <input id="poids" type="number" placeholder="Poids (kg)" />
+    <button id="creer">Créer</button>
+  </fieldset>
+
+  <fieldset>
+    <legend>2. Avancer le statut d'un lot</legend>
+    <input id="idStatut" type="number" placeholder="ID du lot" />
+    <select id="nouveauStatut">
+      <option value="1">1 - Fermenté</option>
+      <option value="2">2 - Séché</option>
+      <option value="3">3 - En transit</option>
+      <option value="4">4 - Livré</option>
+      <option value="5">5 - Exporté</option>
+    </select>
+    <button id="btnStatut">Avancer</button>
+  </fieldset>
+
+  <fieldset>
+    <legend>3. Transférer un lot</legend>
+    <input id="idTransfert" type="number" placeholder="ID du lot" />
+    <input id="destinataire" placeholder="Adresse 0x... destinataire agréé" size="44" />
+    <button id="btnTransferer">Transférer</button>
+  </fieldset>
+
+  <fieldset>
+    <legend>4. Consulter un lot et son historique complet</legend>
+    <input id="idLot" type="number" placeholder="Identifiant du lot" />
+    <button id="voir">Voir l'état actuel</button>
+    <button id="btnHistorique">Chronologie complète (Événements)</button>
+  </fieldset>
+
+  <h3>Journal</h3>
+  <div id="journal"></div>
+  <script src="app.js"></script>
+</body>
+</html>

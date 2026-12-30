@@ -1,0 +1,62 @@
+INFO [12-29|21:22:09.531] Maximum peer count                       ETH=50 total=50
+INFO [12-29|21:22:09.534] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+INFO [12-29|21:22:09.539] Set global gas cap                       cap=50,000,000
+INFO [12-29|21:22:09.540] Initializing the KZG library             backend=gokzg
+INFO [12-29|21:22:09.589] Allocated trie memory caches             clean=154.00MiB dirty=256.00MiB
+INFO [12-29|21:22:09.593] Using pebble as the backing database
+INFO [12-29|21:22:09.593] Allocated cache and file handles         database=/home/dell/pld2123/ch1/node2/geth/chaindata cache=512.00MiB handles=524,288
+INFO [12-29|21:22:09.626] Opened ancient database                  database=/home/dell/pld2123/ch1/node2/geth/chaindata/ancient/chain readonly=false
+INFO [12-29|21:22:09.626] State scheme set to already existing     scheme=hash
+INFO [12-29|21:22:09.626] Initialising Ethereum protocol           network=2123 dbversion=<nil>
+INFO [12-29|21:22:09.630] 
+INFO [12-29|21:22:09.630] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-29|21:22:09.630] Chain ID:  2123 (unknown)
+INFO [12-29|21:22:09.631] Consensus: Clique (proof-of-authority)
+INFO [12-29|21:22:09.631] 
+INFO [12-29|21:22:09.631] Pre-Merge hard forks (block based):
+INFO [12-29|21:22:09.631]  - Homestead:                   #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/homestead.md)
+INFO [12-29|21:22:09.631]  - Tangerine Whistle (EIP 150): #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/tangerine-whistle.md)
+INFO [12-29|21:22:09.631]  - Spurious Dragon/1 (EIP 155): #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/spurious-dragon.md)
+INFO [12-29|21:22:09.631]  - Spurious Dragon/2 (EIP 158): #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/spurious-dragon.md)
+INFO [12-29|21:22:09.631]  - Byzantium:                   #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/byzantium.md)
+INFO [12-29|21:22:09.631]  - Constantinople:              #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/constantinople.md)
+INFO [12-29|21:22:09.631]  - Petersburg:                  #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/petersburg.md)
+INFO [12-29|21:22:09.631]  - Istanbul:                    #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/istanbul.md)
+INFO [12-29|21:22:09.631]  - Berlin:                      #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/berlin.md)
+INFO [12-29|21:22:09.631]  - London:                      #0        (https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/london.md)
+INFO [12-29|21:22:09.631] 
+INFO [12-29|21:22:09.631] The Merge is not yet available for this network!
+INFO [12-29|21:22:09.631]  - Hard-fork specification: https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/paris.md
+INFO [12-29|21:22:09.631] 
+INFO [12-29|21:22:09.631] Post-Merge hard forks (timestamp based):
+INFO [12-29|21:22:09.631] 
+INFO [12-29|21:22:09.631] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-29|21:22:09.631] 
+INFO [12-29|21:22:09.632] Loaded most recent local block           number=0 hash=3e672b..252b06 td=1 age=57y9mo3w
+WARN [12-29|21:22:09.632] Failed to load snapshot                  err="missing or corrupted snapshot"
+INFO [12-29|21:22:09.639] Rebuilding state snapshot
+INFO [12-29|21:22:09.642] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [12-29|21:22:09.642] Resuming state snapshot generation       root=127ef5..93c551 accounts=0 slots=0 storage=0.00B dangling=0 elapsed=3.197ms
+INFO [12-29|21:22:09.646] Generated state snapshot                 accounts=2 slots=0 storage=96.00B dangling=0 elapsed=6.839ms
+INFO [12-29|21:22:09.815] Enabled snap sync                        head=0 hash=3e672b..252b06
+INFO [12-29|21:22:09.816] Gasprice oracle is ignoring threshold set threshold=2
+WARN [12-29|21:22:09.821] Engine API enabled                       protocol=eth
+WARN [12-29|21:22:09.821] Engine API started but chain not configured for merge yet
+INFO [12-29|21:22:09.822] Starting peer-to-peer node               instance=Geth/v1.13.15-stable-c5ba367e/linux-amd64/go1.21.6
+INFO [12-29|21:22:09.827] Stored checkpoint snapshot to disk       number=0 hash=3e672b..252b06
+INFO [12-29|21:22:09.861] New local node record                    seq=1,798,579,329,858 id=a527e51c4901f584 ip=127.0.0.1 udp=0 tcp=30304
+INFO [12-29|21:22:09.861] Started P2P networking                   self="enode://cd58a52b6a8989bd07cd0278cd41d0bfb418add897c6159fbfbc9e09ed44ce9c0196f222f23909d4e12d716c363727ada6f32635b8ba8ac009061bb2afa97341@127.0.0.1:30304?discport=0"
+INFO [12-29|21:22:09.863] IPC endpoint opened                      url=/home/dell/pld2123/ch1/node2/geth.ipc
+INFO [12-29|21:22:09.864] Generated JWT secret                     path=/home/dell/pld2123/ch1/node2/geth/jwtsecret
+INFO [12-29|21:22:09.865] HTTP server started                      endpoint=127.0.0.1:8546 auth=false prefix= cors= vhosts=localhost
+INFO [12-29|21:22:09.866] WebSocket enabled                        url=ws://127.0.0.1:8552
+INFO [12-29|21:22:09.867] HTTP server started                      endpoint=127.0.0.1:8552 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [12-29|22:36:05.093] Got interrupt, shutting down...
+INFO [12-29|22:36:05.094] HTTP server stopped                      endpoint=127.0.0.1:8546
+INFO [12-29|22:36:05.094] HTTP server stopped                      endpoint=127.0.0.1:8552
+INFO [12-29|22:36:05.095] IPC endpoint closed                      url=/home/dell/pld2123/ch1/node2/geth.ipc
+INFO [12-29|22:36:05.096] Ethereum protocol stopped
+INFO [12-29|22:36:05.096] Transaction pool stopped
+INFO [12-29|22:36:05.108] Writing snapshot state to disk           root=127ef5..93c551
+INFO [12-29|22:36:05.108] Persisted trie from memory database      nodes=0 size=0.00B time="3.3µs" gcnodes=0 gcsize=0.00B gctime=0s livenodes=0 livesize=0.00B
+INFO [12-29|22:36:05.109] Blockchain stopped

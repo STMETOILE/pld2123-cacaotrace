@@ -1,0 +1,48 @@
+[
+  {
+    "type": "LotCree",
+    "bloc": 4,
+    "transaction": "0x6375d8841804627b2db19f72103c338c99311804cd08c4dcd17df7fb59c8db5b",
+    "donnees": {
+      "0": "1",
+      "1": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "2": "Soubré",
+      "3": "1200",
+      "__length__": 4,
+      "id": "1",
+      "par": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "origine": "Soubré",
+      "poidsKg": "1200"
+    }
+  },
+  {
+    "type": "LotCree",
+    "bloc": 7,
+    "transaction": "0x02c828f91e2dae2fa1a9d8f62bc3b4d873e1e778d104b77775d50be2c665f994",
+    "donnees": {
+      "0": "2",
+      "1": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "2": "Soubré",
+      "3": "1200",
+      "__length__": 4,
+      "id": "2",
+      "par": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "origine": "Soubré",
+      "poidsKg": "1200"
+    }
+  },
+  {
+    "type": "LotTransfere",
+    "bloc": 12,
+    "transaction": "0xb018e3173c68c7ebe31babb7f280acfad64640e8bc7f8b5a315a2dd42eba0c65",
+    "donnees": {
+      "0": "2",
+      "1": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "2": "0x22d491Bde2303f2f43325b2108D26f1eAbA1e32b",
+      "__length__": 3,
+      "id": "2",
+      "de": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "vers": "0x22d491Bde2303f2f43325b2108D26f1eAbA1e32b"
+    }
+  }
+]
